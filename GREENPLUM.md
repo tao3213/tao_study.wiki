@@ -1,3 +1,4 @@
+http://blog.csdn.net/mavs41/article/details/44918529
 [优化篇](http://blog.csdn.net/u012948976/article/details/52695397#1-vacuum)
 1、数据写入、查询分别使用不同的用户，GP创建用户时为不同用户指定不同的资源队列
 2、用group by对distinct改写，因为DISTINCT要进行排序操作
